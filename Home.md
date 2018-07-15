@@ -12,7 +12,7 @@
 
 ##  [新唐人](https://xtv.zw24f.ga/5)
 
-##  [聚缘阁](https://123a.hc3e.cf/)
+##  [聚缘阁](https://133a.hc3e.cf/)
 
 ##  [youtube](https://you9.zw24f.ga/17)
 
