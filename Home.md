@@ -17,9 +17,9 @@
 ##  [youtube](https://you9.zw24f.ga/17)
 
 
-##  [新唐人网络直播电脑版](http://j84fk5.e45.esticoders.com/xtr.html)
+##  [新唐人网络直播电脑版](http://hao25.e45.esticoders.com/xtr.html)
 
-##  [新唐人网络直播手机版](http://j84fk5.e45.esticoders.com/sj.html)
+##  [新唐人网络直播手机版](http://hao25.e45.esticoders.com/sj.html)
 
 
 
