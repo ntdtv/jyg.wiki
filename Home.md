@@ -19,7 +19,7 @@
 
 ##  [新唐人网络直播电脑版](http://1c6krfj.e45.esticoders.com/tv.html)
 
-##  [新唐人网络直播手机版](http://1c6kr53fj.e45.esticoders.com/xtr.html)
+##  [新唐人网络直播手机版](http://1c6kr53fj.e45.esticoders.com/sj.html)
 
 
 
