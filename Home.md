@@ -17,9 +17,9 @@
 ##  [youtube](https://you9.zw24f.ga/17)
 
 
-##  [新唐人网络直播电脑版](http://tv9.8832.ga/xtr.html)
+##  [新唐人网络直播电脑版](http://32764.hao99.sileroux.com/xtr.html)
 
-##  [新唐人网络直播手机版](http://tv9.8832.ga/sj.html)
+##  [新唐人网络直播手机版](http://325474.hao99.sileroux.com/xtr.html)
 
 
 
