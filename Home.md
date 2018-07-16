@@ -14,11 +14,11 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 ##  [动态网](https://dt47.zw24f.ga/588)
 
-##  [新唐人](https://xtv.zw24f.ga/5)
+##  [新唐人](https://s332.zw24f.ga/5)
 
 ##  [聚缘阁](https://133a.hc3e.cf/)
 
-##  [youtube](https://you9.zw24f.ga/17)
+##  [youtube](https://y554.zw24f.ga/17)
 
 
 ##  [新唐人网络直播电脑版](http://1c6krfj.e45.esticoders.com/tv.html)
