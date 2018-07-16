@@ -16,7 +16,7 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 ##  [新唐人](https://s332.a33r.tk/5)
 
-##  [聚缘阁](https://133a.hc3e.cf/)
+##  [聚缘阁](https://132w.hc3e.cf/)
 
 ##  [youtube](https://y554.a33r.tk/17)
 
