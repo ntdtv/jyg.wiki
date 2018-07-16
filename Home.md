@@ -12,18 +12,21 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 **免费提供翻墙看真实新闻，看youtube视频，无限宽带，欢迎使用**
 
-##  [动态网](https://dt47.a33r.tk/588)
+##  [动态网](https://de3.a33r.tk/588)
 
-##  [新唐人](https://s332.a33r.tk/5)
+##  [新唐人](https://s35t.a33r.tk/5)
 
-##  [聚缘阁](https://132w.hc3e.cf/)
+##  [聚缘阁](https://1dwhc3e.cf/)
 
-##  [youtube](https://y554.a33r.tk/17)
+##  [youtube](https://ye2.a33r.tk/17)
 
+##  [代理入口一](http://as.23.1ag.co.za/)
 
-##  [新唐人网络直播电脑版](http://1c6krfj.e45.esticoders.com/tv.html)
+##  [代理入口二](http://ab.23.1ag.co.za/)
 
-##  [新唐人网络直播手机版](http://1c6kr53fj.e45.esticoders.com/sj.html)
+##  [新唐人网络直播电脑版](http://ce4.e45.esticoders.com/tv.html)
+
+##  [新唐人网络直播手机版](http://cew.e45.esticoders.com/sj.html)
 
 
 
