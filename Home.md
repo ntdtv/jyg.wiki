@@ -16,7 +16,7 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 ##  [新唐人](http://147u659.ea.epigen.tk/5)
 
-##  [聚缘阁](http://1ed.hc3e.cf)
+##  [聚缘阁](http://1698.hc3e.cf)
 
 ##  [youtube](http://14745ng9.ea.epigen.tk/17)
 
