@@ -12,21 +12,11 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 **免费提供翻墙看真实新闻，看youtube视频，无限宽带，欢迎使用**
 
-##  [动态网](http://143ng9.ea.epigen.tk/588)
-
-##  [新唐人](http://147u659.ea.epigen.tk/5)
-
-##  [聚缘阁](http://1698.hc3e.cf)
-
-##  [youtube](http://14745ng9.ea.epigen.tk/17)
 
 ##  [代理入口一](http://24.sk6.sketchgallery.org/)
 
 ##  [代理入口二](http://2e4.sk6.sketchgallery.org//)
 
-##  [新唐人网络直播电脑版](http://cet4.e45.esticoders.com/tv.html)
-
-##  [新唐人网络直播手机版](http://cret.e45.esticoders.com/sj.html)
 
 
 
