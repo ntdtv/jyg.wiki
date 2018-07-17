@@ -20,9 +20,9 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 ##  [youtube](http://14745ng9.ea.epigen.tk/17)
 
-##  [代理入口一](http://as.23.1ag.co.za/)
+##  [代理入口一](http://24.sk6.sketchgallery.org/)
 
-##  [代理入口二](http://ab.23.1ag.co.za/)
+##  [代理入口二](http://2e4.sk6.sketchgallery.org//)
 
 ##  [新唐人网络直播电脑版](http://ce4.e45.esticoders.com/tv.html)
 
