@@ -24,9 +24,9 @@ https://git.io/xtrds  【新唐人电视的意思】
 
 ##  [代理入口二](http://2e4.sk6.sketchgallery.org//)
 
-##  [新唐人网络直播电脑版](http://ce4.e45.esticoders.com/tv.html)
+##  [新唐人网络直播电脑版](http://cet4.e45.esticoders.com/tv.html)
 
-##  [新唐人网络直播手机版](http://cew.e45.esticoders.com/sj.html)
+##  [新唐人网络直播手机版](http://cret.e45.esticoders.com/sj.html)
 
 
 
