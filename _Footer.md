@@ -2,6 +2,6 @@
 
 ### https://x.co/juyuange
 
-### https://x.co/ntdtv
+### https://git.io/ntdtv
 
 联系聚缘阁juyuange@gmail.com
