@@ -1,5 +1,5 @@
 
-##  [动态网](http://u88.lamela-trans.com)
+##  [动态网](http://ip7.lamela-trans.com)
 
 ##  [聚缘阁](https://d307nufv7j28xa.cloudfront.net/)
 
