@@ -1,7 +1,7 @@
 
 ##  [动态网](http://ip7.lamela-trans.com)
 
-##  [聚缘阁](https://d307nufv7j28xa.cloudfront.net/)
+##  [聚缘阁](https://d2627mum1pd3qr.cloudfront.net/)
 
 ##  [聚缘阁](https://d1sole8gmcil2z.cloudfront.net/)
 
