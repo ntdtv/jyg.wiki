@@ -1,5 +1,5 @@
 
-##  [动态网](http://u89.lamela-trans.com/)
+##  [动态网](https://d2627mum1pd3qr.cloudfront.net/t-22-8)
 
 ##  [聚缘阁](https://d2627mum1pd3qr.cloudfront.net/)
 
