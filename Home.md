@@ -11,9 +11,7 @@ https://git.io/ntdtv
 
 
 
-##  [代理入口一](http://24.sk6.sketchgallery.org/)
-
-##  [代理入口二](http://2e4.sk6.sketchgallery.org//)
+##  [代理入口一](http://2464.sk6.sketchgallery.org/)
 
 ##  [聚缘阁](https://d307nufv7j28xa.cloudfront.net/)
 
