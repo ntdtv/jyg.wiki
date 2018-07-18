@@ -11,7 +11,7 @@ https://git.io/ntdtv
 
 
 
-##  [代理入口一](http://2464.sk6.sketchgallery.org/)
+##  [代理入口一](http://u88.lamela-trans.com)
 
 ##  [聚缘阁](https://d307nufv7j28xa.cloudfront.net/)
 
