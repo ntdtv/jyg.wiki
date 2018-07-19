@@ -1,7 +1,7 @@
 
-##  [动态网](https://d2g7hdvj06mwru.cloudfront.net/t-22-8)
+##  [动态网](https://dv5hhgo1n3v6x.cloudfront.net/t-22-8)
 
-##  [聚缘阁](https://d50x25rop6pyc.cloudfront.net)
+##  [聚缘阁](https://d2hkfxke9n1bso.cloudfront.net)
 
 ##  [聚缘阁](https://d2d7wq8jqv09f0.cloudfront.net)
 
