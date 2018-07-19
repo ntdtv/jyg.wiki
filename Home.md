@@ -1,5 +1,5 @@
 
-##  [动态网](https://d3h4qnpbp2n19z.cloudfront.net/t-22-8)
+##  [动态网](https://1991813860.rsc.cdn77.org/t-22-8)
 
 ##  [聚缘阁](https://d2f5cvcux5pyy7.cloudfront.net/)
 
