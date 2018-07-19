@@ -1,9 +1,9 @@
 
-##  [动态网](https://1991813860.rsc.cdn77.org/t-22-8)
+##  [动态网](https://d2g7hdvj06mwru.cloudfront.net/t-22-8)
 
-##  [聚缘阁](https://ej.eddy.ee/)
+##  [聚缘阁](https://d50x25rop6pyc.cloudfront.net)
 
-##  [聚缘阁](https://p3.patronus.hr)
+##  [聚缘阁](https://d2d7wq8jqv09f0.cloudfront.net)
 
 ##  [代理手机版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
