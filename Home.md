@@ -1,7 +1,7 @@
 
 ##  [动态网](https://1991813860.rsc.cdn77.org/t-22-8)
 
-##  [聚缘阁](https://d2f5cvcux5pyy7.cloudfront.net/)
+##  [聚缘阁](https://ej.eddy.ee/)
 
 ##  [聚缘阁](https://d1c51my2pbiobg.cloudfront.net/)
 
