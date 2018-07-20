@@ -1,9 +1,9 @@
 
-##  [动态网](https://dv5hhgo1n3v6x.cloudfront.net/t-22-8)
+##  [动态网](https://d1ss12rzfj7zka.cloudfront.net/t-22-8)
 
-##  [聚缘阁](https://d2hkfxke9n1bso.cloudfront.net)
+##  [聚缘阁](https://dbacrdmh3orvt.cloudfront.net)
 
-##  [聚缘阁](https://d2d7wq8jqv09f0.cloudfront.net)
+##  [聚缘阁](https://d3mhapaxneyz4b.cloudfront.net)
 
 ##  [代理手机版](https://github.com/dtw9/9/raw/master/201861502.apk)
 
