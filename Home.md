@@ -1,5 +1,5 @@
 
-##  [动态网](https://d1ss12rzfj7zka.cloudfront.net/t-22-8)
+##  [聚缘阁代理二](http://t.cn/RgE4hOq)
 
 ##  [聚缘阁](https://dbacrdmh3orvt.cloudfront.net)
 
