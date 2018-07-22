@@ -1,5 +1,5 @@
 
-##  [聚缘阁代理二](http://u6.gg/dQypw)
+##  [聚缘阁代理二](https://0x9.me/tPZ36)
 
 ##  [聚缘阁](https://dbacrdmh3orvt.cloudfront.net)
 
