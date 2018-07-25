@@ -1,5 +1,4 @@
 
-##  [聚缘阁代理二](https://x.co/ddg)
 
 ##  [动态网]( https://hv8ttuq5y1.execute-api.ap-northeast-1.amazonaws.com/v)
  
