@@ -1,17 +1,25 @@
-
-
-##  [动态网]( https://hv8ttuq5y1.execute-api.ap-northeast-1.amazonaws.com/v)
- 
-
-##  [聚缘阁]( https://nnpsmlz7u8.execute-api.us-east-2.amazonaws.com/hao)
-
-##  [代理手机版](https://github.com/dtw9/9/raw/master/201861502.apk)
+![](https://raw.githubusercontent.com/hao369/a/master/j.jpg)
 
 
 
 
+## 亚马逊翻墙代理 
+
+时而可访问 请逐一点击
+
+### **[入口一](https://s3.amazonaws.com/dtw/jyg.html)** **[入口二](https://s3.eu-west-2.amazonaws.com/jyg2/jyg.html)**
+
+### **[入口三](https://s3-ap-southeast-1.amazonaws.com/jyg4/jyg.html)**  **[入口四](https://s3-ap-northeast-1.amazonaws.com/jyg9/jyg.html)**
+
+### **[入口五](https://s3.ap-south-1.amazonaws.com/jyg5/jyg.html)**  **[入口六](https://s3-us-west-2.amazonaws.com/jyg7/jyg.html)**
 
 
+###  **[入口七](https://s3-us-west-1.amazonaws.com/jyg6/jyg.html)**  **[入口八](https://s3-eu-west-1.amazonaws.com/jyg8/jyg.html)**
 
 
+###  **[入口九](https://s3.eu-central-1.amazonaws.com/jyg3/jyg.html)**  **[入口十](https://s3-ap-southeast-2.amazonaws.com/jyg1/jyg.html)**
 
+
+##  聚缘阁代理安卓版
+
+https://git.io/jygapk
