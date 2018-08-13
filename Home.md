@@ -8,7 +8,7 @@
 
 时而可访问 请逐一点击
 
-### **[入口一](https://0zpzup6k8i.execute-api.ap-northeast-2.amazonaws.com/h)** **[入口二](https://0u8zywgj39.execute-api.ap-northeast-2.amazonaws.com/j)**
+### **[入口一](https://s3.amazonaws.com/dtw/jyg.html)** **[入口二](https://s3.ap-northeast-2.amazonaws.com/haojyg/jyg.html)**
 
 ### **[入口三]( https://j7isvhjm7k.execute-api.ap-southeast-1.amazonaws.com/tv)**  **[入口四](https://j7isvhjm7k.execute-api.ap-southeast-1.amazonaws.com/tv)**
 
