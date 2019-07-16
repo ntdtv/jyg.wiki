@@ -8,7 +8,7 @@
 
 
 
-### [入口一](https://git.io/gfree)
+### [翻墙入口](http://ntd.eltrs.cf)
 
 ### [入口二](https://git.io/juyuange)
 
